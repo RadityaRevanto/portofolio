@@ -1,17 +1,21 @@
-import HeroSection from "@/components/sections/HeroSection";
-import ExperienceSection from "@/components/sections/ExperienceSection";
-import ProjectsSection from "@/components/sections/ProjectsSection";
-import SkillsSection from "@/components/sections/SkillsSection";
-import ContactSection from "@/components/sections/ContactSection";
+import Header from "@/components/layout/Navbar";
+import Intro from "@/features/intro/Intro";
+import Projects from "@/features/projects/Projects";
+import Experience from "@/features/experience/Experience";
+import Skills from "@/features/skills/Skills";
+import Contact from "@/features/contact/Contact";
 
 export default function HomePage() {
   return (
-    <main>
-      <HeroSection />
-      <ExperienceSection />
-      <ProjectsSection />
-      <SkillsSection />
-      <ContactSection />
-    </main>
+    <>
+      <Header />
+      <main>
+        <Intro />
+        <Projects />
+        <Experience />
+        <Skills />
+      </main>
+      <Contact />
+    </>
   );
 }

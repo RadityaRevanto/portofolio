@@ -1,18 +1,20 @@
-import Navbar from "@/components/layout/Navbar";
-import Footer from "@/components/layout/Footer";
+import "@fontsource-variable/bricolage-grotesque";
+import "@fontsource-variable/dm-sans";
+import MotionProvider from "@/components/MotionProvider";
 import "./globals.css";
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+export const metadata = {
+  title: "Raditya Revanto — Software Engineer",
+  description:
+    "Web and mobile projects by Raditya Revanto, software engineer working with Next.js and Flutter.",
+  icons: { icon: "/rr.svg" },
+};
+
+export default function Layout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="id" suppressHydrationWarning>
+    <html lang="en">
       <body>
-        <Navbar />
-        {children}
-        <Footer />
+        <MotionProvider>{children}</MotionProvider>
       </body>
     </html>
   );
